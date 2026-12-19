@@ -9,6 +9,16 @@ Software developer at Cooveb, working on applied AI and full-stack products. Out
 - **AI Hotels:** conversational hotel search. It keeps travel constraints across turns, queries live hotel inventory and shows results on a map.
 - **Cooveb Moments:** a mobile marketplace for celebrations and gifting, with bookings, invitations and RSVPs, plus an AI workflow that generates and edits event posters from listing details.
 
+## Projects
+
+| Project | What it is |
+|---|---|
+| [autonomous-security-lab-assistant](https://github.com/Gokul0912/autonomous-security-lab-assistant) | An MCP-style security assistant that is safe by default: JSON-RPC tool serving, guardrails checked before any network action, refusal of out-of-scope requests, audit logs and replayable run reports. |
+| [gst-invoice-extraction](https://github.com/Gokul0912/gst-invoice-extraction) | Reads HSN codes and line-item GST from invoice photos with a local vision model. 45 correct and 0 wrong on 25 new photos. |
+| [rag-question-answering-api](https://github.com/Gokul0912/rag-question-answering-api) | FastAPI document Q&A: PDF chunking, Sentence Transformers embeddings, FAISS retrieval and local Ollama answers. |
+| [veltrix](https://github.com/Gokul0912/veltrix) | Local code-review console that traces how a Git change spreads through a repo's dependencies and writes a review brief. |
+| [resume-ats-optimizer](https://github.com/Gokul0912/resume-ats-optimizer) | Self-hosted resume tailoring with ATS checks, rewrites grounded in your own resume, and a guardrail against invented claims. |
+
 ## Research
 
 | Project | Result |
@@ -17,17 +27,4 @@ Software developer at Cooveb, working on applied AI and full-stack products. Out
 | [ai-microscope](https://github.com/Gokul0912/ai-microscope) | Activation patching on Llama 3.2 3B, and paired NF4 vs int8 comparisons on the same questions. |
 | [genesis](https://github.com/Gokul0912/genesis) | A program that proposes equations for an unknown system and picks the experiment that best tells them apart. |
 
-## Projects
-
-| Project | What it is |
-|---|---|
-| [gst-invoice-extraction](https://github.com/Gokul0912/gst-invoice-extraction) | Reads HSN codes and line-item GST from invoice photos with a local vision model. 45 correct and 0 wrong on 25 new photos. |
-| [rag-question-answering-api](https://github.com/Gokul0912/rag-question-answering-api) | FastAPI document Q&A: PDF chunking, Sentence Transformers embeddings, FAISS retrieval and local Ollama answers. |
-| [veltrix](https://github.com/Gokul0912/veltrix) | Local code-review console that traces how a Git change spreads through a repo's dependencies and writes a review brief. |
-| [resume-ats-optimizer](https://github.com/Gokul0912/resume-ats-optimizer) | Self-hosted resume tailoring with ATS checks, grounded rewrites and an application tracker. |
-| [applyai-job-application-assistant](https://github.com/Gokul0912/applyai-job-application-assistant) | Job search, match scoring, cover letters and application tracking in one local app. |
-| [govt-job-tracker](https://github.com/Gokul0912/govt-job-tracker) | Government job and syllabus tracker for Tamil Nadu CS graduates, with eligibility checks and a mock interview mode. |
-
-Smaller APIs: [credit-approval-api](https://github.com/Gokul0912/credit-approval-api) (Django), [fuel-route-api](https://github.com/Gokul0912/fuel-route-api) (Django), [finance-records-api](https://github.com/Gokul0912/finance-records-api) (TypeScript), [workforce-attendance-overtime-hrms](https://github.com/Gokul0912/workforce-attendance-overtime-hrms) (Spring Boot), [trader-sentiment-analysis](https://github.com/Gokul0912/trader-sentiment-analysis) (pandas).
-
-**Tools:** Python, FastAPI, Django, PyTorch, transformers, llama.cpp, FAISS, Ollama, TypeScript, Node.js, Next.js, PostgreSQL, Supabase.
+**Tools:** Python, FastAPI, PyTorch, transformers, llama.cpp, FAISS, Ollama, TypeScript, Node.js, Next.js, PostgreSQL, Supabase.
