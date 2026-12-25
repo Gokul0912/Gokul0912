@@ -14,7 +14,7 @@ Software developer at Cooveb, working on applied AI and full-stack products. Out
 | Project | What it is |
 |---|---|
 | [autonomous-security-lab-assistant](https://github.com/Gokul0912/autonomous-security-lab-assistant) | An MCP-style security assistant that is safe by default: JSON-RPC tool serving, guardrails checked before any network action, refusal of out-of-scope requests, audit logs and replayable run reports. [Live demo](https://gokul0912.github.io/autonomous-security-lab-assistant/) |
-| [gst-invoice-extraction](https://github.com/Gokul0912/gst-invoice-extraction) | Reads HSN codes and line-item GST from invoice photos with a local vision model. 45 correct and 0 wrong on 25 new photos. |
+| [gst-invoice-extraction](https://github.com/Gokul0912/gst-invoice-extraction) | Reads HSN codes and line-item GST from invoice photos with a local vision model, and withholds lines it can't verify. On 25 synthetic photos (v0.1.0): 45 correct, 0 wrong, 44 withheld. |
 | [rag-question-answering-api](https://github.com/Gokul0912/rag-question-answering-api) | FastAPI document Q&A: PDF chunking, Sentence Transformers embeddings, FAISS retrieval and local Ollama answers. |
 | [veltrix](https://github.com/Gokul0912/veltrix) | Local code-review console that traces how a Git change spreads through a repo's dependencies and writes a review brief. [Live demo](https://gokul0912.github.io/veltrix/) |
 | [resume-ats-optimizer](https://github.com/Gokul0912/resume-ats-optimizer) | Self-hosted resume tailoring with ATS checks, rewrites grounded in your own resume, and a guardrail against invented claims. |
